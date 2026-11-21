@@ -1,0 +1,3 @@
+{"course": "B10", "exclusive": ["B11"], "requires": []}
+{"course": "B11", "exclusive": ["B10"], "requires": []}
+{"course": "B12", "exclusive": [], "requires": ["B10", "B11"]}

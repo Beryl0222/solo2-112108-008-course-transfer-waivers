@@ -1,0 +1,4 @@
+{"receipt": "R011", "student": "X1", "course": "B10", "academic_year": 2025, "record_ids": ["w2"], "attest": "credit", "section": null, "at": "2026-11-23T09:00:00+08:00"}
+{"receipt": "R012", "student": "X1", "course": "B11", "academic_year": 2025, "record_ids": [], "attest": "enrolled", "section": "S11", "at": "2026-11-23T09:01:00+08:00"}
+{"receipt": "R013", "student": "X1", "course": "B12", "academic_year": 2025, "record_ids": [], "attest": "pre-enrolled", "section": "S12", "at": "2026-11-23T09:02:00+08:00"}
+{"receipt": "R014", "student": "X2", "course": "B10", "academic_year": 2025, "record_ids": ["w4"], "attest": "pending", "section": null, "at": "2026-11-23T10:00:00+08:00"}

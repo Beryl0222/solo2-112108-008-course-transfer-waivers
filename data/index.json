@@ -1,0 +1,43 @@
+{
+  "courses": [
+    "id",
+    "school",
+    "year",
+    "track",
+    "title",
+    "outcomes",
+    "credits"
+  ],
+  "work": [
+    "id",
+    "student",
+    "course",
+    "course_year",
+    "project",
+    "author",
+    "at",
+    "comment"
+  ],
+  "pathways": [
+    "course",
+    "exclusive",
+    "requires"
+  ],
+  "sections": [
+    "id",
+    "course",
+    "term",
+    "weeks",
+    "slot"
+  ],
+  "exchanges": [
+    "receipt",
+    "student",
+    "course",
+    "academic_year",
+    "record_ids",
+    "attest",
+    "section",
+    "at"
+  ]
+}
